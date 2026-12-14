@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I observed a moment of silence at 7:00 a.m. for your last alarm—you still haven't patched the drywall.";
+  "Clearly the power went out at 6:59 a.m.—look, I'm blinking 12:00. Don't check the microwave; it's a snitch.";
 
 if (LINE.includes("\n") || LINE.includes("\r")) {
   throw new Error("Entry must be a single line.");
